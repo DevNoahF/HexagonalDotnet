@@ -1,0 +1,42 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Hexagonal</name>
+    </assembly>
+    <members>
+        <member name="M:Hexagonal.Controllers.AlunoController.Create(Hexagonal.Models.Aluno)">
+            <summary>
+            Faça o input apenas de FirstName, LastName, Email, Matricula e BirthDate
+            </summary>
+        </member>
+        <member name="T:Hexagonal.Migrations.CreateAlunosTable">
+            <inheritdoc />
+        </member>
+        <member name="M:Hexagonal.Migrations.CreateAlunosTable.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:Hexagonal.Migrations.CreateAlunosTable.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:Hexagonal.Migrations.CreateAlunosTable.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:Hexagonal.Migrations.UniqueMatricula">
+            <inheritdoc />
+        </member>
+        <member name="M:Hexagonal.Migrations.UniqueMatricula.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:Hexagonal.Migrations.UniqueMatricula.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:Hexagonal.Migrations.UniqueMatricula.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:Program">
+            <summary>
+            Auto-generated public partial Program class for top-level statement apps.
+            </summary>
+        </member>
+    </members>
+</doc>
